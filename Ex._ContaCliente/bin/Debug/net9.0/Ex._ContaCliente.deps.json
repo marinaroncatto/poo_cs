@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Ex._ContaCliente/1.0.0": {
+        "runtime": {
+          "Ex._ContaCliente.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ex._ContaCliente/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

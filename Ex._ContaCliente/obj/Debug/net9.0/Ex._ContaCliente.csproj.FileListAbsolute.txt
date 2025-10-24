@@ -1,0 +1,14 @@
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\bin\Debug\net9.0\Ex._ContaCliente.exe
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\bin\Debug\net9.0\Ex._ContaCliente.deps.json
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\bin\Debug\net9.0\Ex._ContaCliente.runtimeconfig.json
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\bin\Debug\net9.0\Ex._ContaCliente.dll
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\bin\Debug\net9.0\Ex._ContaCliente.pdb
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\obj\Debug\net9.0\Ex._ContaCliente.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\obj\Debug\net9.0\Ex._ContaCliente.AssemblyInfoInputs.cache
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\obj\Debug\net9.0\Ex._ContaCliente.AssemblyInfo.cs
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\obj\Debug\net9.0\Ex._ContaCliente.csproj.CoreCompileInputs.cache
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\obj\Debug\net9.0\Ex._ContaCliente.dll
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\obj\Debug\net9.0\refint\Ex._ContaCliente.dll
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\obj\Debug\net9.0\Ex._ContaCliente.pdb
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\obj\Debug\net9.0\Ex._ContaCliente.genruntimeconfig.cache
+c:\Users\migue\Documents\Marina\poo_cs\Ex._ContaCliente\obj\Debug\net9.0\ref\Ex._ContaCliente.dll
